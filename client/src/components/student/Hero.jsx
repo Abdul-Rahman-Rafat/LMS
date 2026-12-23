@@ -33,9 +33,7 @@ const Hero = () => {
           Get Started →
         </button>
       </div>
-      <div>
-        <Numbers />
-      </div>
+      <div>{/* <Numbers /> */}</div>
       {/* <Companies /> */}
       <div className="flex  items-center gap-[720px] py-20">
         <div className="text-4xl">
